@@ -340,6 +340,55 @@
       "role": "approved_release_artifact"
     },
     {
+      "path": "integrations/openhpsdr/README.md",
+      "bytes": 4000,
+      "sha256": "c55e2c64182a3147ace80aa9861d45cab166644d7a3ee11c6a64a3db7cb80cf7",
+      "licence_scope": "project-documentation",
+      "role": "contributed_pending_owner_review"
+    },
+    {
+      "path": "integrations/openhpsdr/check_hpsdr.py",
+      "bytes": 6694,
+      "sha256": "390060a557900bc3f04f1352511a4dff874af6dc79522ba6e4101ff7ab6b5f58",
+      "licence_scope": "project-code",
+      "role": "contributed_pending_owner_review"
+    },
+    {
+      "path": "integrations/openhpsdr/pi5_hpsdr.py",
+      "bytes": 16228,
+      "sha256": "fcb1a4c51a927914fc4ee74c65c68250963656d97308cd9077ba09b3fa6eacec",
+      "licence_scope": "project-code",
+      "role": "contributed_pending_owner_review"
+    },
+    {
+      "path": "integrations/soapy/CMakeLists.txt",
+      "bytes": 862,
+      "sha256": "b42e5cb3aa82883af552a82461708a99428ee80a9c27cfe32cd869161b47745e",
+      "licence_scope": "project-code",
+      "role": "contributed_pending_owner_review"
+    },
+    {
+      "path": "integrations/soapy/Pi5WiFiSoapy.cpp",
+      "bytes": 13477,
+      "sha256": "bb60ded401e30660f91f5254aa93563af2096e57f5eaad014048a3eb78d40229",
+      "licence_scope": "project-code",
+      "role": "contributed_pending_owner_review"
+    },
+    {
+      "path": "integrations/soapy/README.md",
+      "bytes": 3850,
+      "sha256": "724affdd933643efb98062cfcac80fc29fd03daf87028ac2ec3dedd09fc2e17d",
+      "licence_scope": "project-documentation",
+      "role": "contributed_pending_owner_review"
+    },
+    {
+      "path": "integrations/soapy/check_soapy.cpp",
+      "bytes": 7903,
+      "sha256": "6afc395725eb3b44d2e95d3cf5064dbba29f304f39c0bda18a922d08f7550483",
+      "licence_scope": "project-code",
+      "role": "contributed_pending_owner_review"
+    },
+    {
       "path": "paper/figures/architecture-overview.png",
       "bytes": 103910,
       "sha256": "d810b75fefecbb8de26c079a77372782c89dcd73dc2a9cb68a09c59cdf09d790",
